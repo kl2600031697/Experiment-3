@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveDash | Food Ordering & Restaurant Discovery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Q1: Responsive Header & Navigation using Flexbox -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="logo">Crave<span>Dash</span></a>
+      
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-outline">Sign In</button>
+        <button class="btn-primary">Cart (2)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Category Strip -->
+    <section class="hero">
+      <div class="container">
+        <h1>Craving something delicious?</h1>
+        <p>Discover top-rated local restaurants and get hot meals delivered fast.</p>
+        <form class="search-bar">
+          <input type="text" placeholder="Search restaurants, cuisines, or dishes..." aria-label="Search">
+          <button type="submit" class="btn-primary">Find Food</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="categories" class="categories-section container">
+      <h2>Explore Categories</h2>
+      <div class="category-list">
+        <button class="category-pill active">All</button>
+        <button class="category-pill">Burgers</button>
+        <button class="category-pill">Pizza</button>
+        <button class="category-pill">Sushi</button>
+        <button class="category-pill">Biryani</button>
+        <button class="category-pill">Healthy</button>
+        <button class="category-pill">Desserts</button>
+      </div>
+    </section>
+
+    <!-- Q2 & Q3: Restaurant Listing Grid with Container Query Support -->
+    <section id="restaurants" class="restaurants-section container">
+      <div class="section-header">
+        <h2>Popular Restaurants Near You</h2>
+        <span class="badge">6 Places Open</span>
+      </div>
+
+      <div class="restaurant-grid">
+        
+        <!-- Card 1 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Gourmet Burger" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Smash & Grill Co.</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="cuisine">American • Burgers • Fries</p>
+              <div class="card-meta">
+                <span>20–30 min</span>
+                <span>•</span>
+                <span>$1.99 Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" alt="Wood-fired Pizza" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Napoli Woodfire</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="cuisine">Italian • Artisan Pizza • Pasta</p>
+              <div class="card-meta">
+                <span>25–35 min</span>
+                <span>•</span>
+                <span>Free Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80" alt="Fresh Sushi Platter" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Sakura Sushi Bar</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="cuisine">Japanese • Sushi • Ramen</p>
+              <div class="card-meta">
+                <span>30–40 min</span>
+                <span>•</span>
+                <span>$2.49 Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" alt="Spiced Biryani" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Royal Spice Kitchen</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p class="cuisine">Indian • Biryani • Tandoori</p>
+              <div class="card-meta">
+                <span>25–35 min</span>
+                <span>•</span>
+                <span>Free Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Healthy Buddha Bowl" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>GreenLeaf Bowls</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="cuisine">Healthy • Salads • Smoothies</p>
+              <div class="card-meta">
+                <span>15–25 min</span>
+                <span>•</span>
+                <span>$1.49 Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card-wrapper">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80" alt="Street Tacos" class="card-img">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>El Camino Taqueria</h3>
+                <span class="rating">★ 4.5</span>
+              </div>
+              <p class="cuisine">Mexican • Tacos • Burritos</p>
+              <div class="card-meta">
+                <span>20–30 min</span>
+                <span>•</span>
+                <span>Free Delivery</span>
+              </div>
+              <button class="btn-card">View Menu</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 CraveDash Food Delivery. Lab Experiment 3.</p>
+  </footer>
+
+</body>
+</html>
